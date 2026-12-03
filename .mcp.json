@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zugferd-bereit": {
+      "type": "http",
+      "url": "https://zugferd-bereit.de/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "zugferd-bereit",
+  "version": "1.0.0",
+  "description": "Validates and creates German ZUGFeRD 2.4 PDF/A-3 and XRechnung 3.0.2 e-invoices (EN 16931, KoSIT 1.6.3, veraPDF). Hosted MCP server.",
+  "author": {
+    "name": "ZUGFeRD-Bereit",
+    "email": "support@zugferd-bereit.de",
+    "url": "https://zugferd-bereit.de"
+  },
+  "homepage": "https://zugferd-bereit.de",
+  "repository": "https://github.com/lamcearber-spec/zugferd-bereit-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "zugferd",
+    "xrechnung",
+    "e-invoice",
+    "e-rechnung",
+    "en16931",
+    "factur-x",
+    "germany",
+    "invoicing",
+    "pdf-a3"
+  ]
+}
